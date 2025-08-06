@@ -1,0 +1,11 @@
+O arquivo makefile serve para fazer a compilação de todo o programa.
+Basta apenas digitar o comando "make" no terminal e todos os arquivos .o serão gerados.
+Depois, basta usar o comando ./main para rodar o programa.
+
+Alternativamente, caso seja desejado usar diretamente o GCC, o programa deve ser compilado da seguinte forma:
+
+gcc -Wall -Wextra -g -o main main.c funcoes/tokens/tokens.c funcoes/tokens/parser.c funcoes/arvore/arvore_sintatica.c funcoes/avaliar.c funcoes/auxiliares/busca_variavel.c funcoes/auxiliares/tipo_token.c funcoes/auxiliares/prioridade.c
+
+PS: Podem ocorrer erros na execução do programa caso fórmulas muito grandes (com mais de 1000 caracteres) sejam colocadas no arquivo de input.
+    O máximo suportado pelo programa é 100 operadores e 100 variáveis por fórmula 
+

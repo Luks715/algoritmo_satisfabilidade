@@ -1,0 +1,1 @@
+int tipo_token(const char* token);

@@ -1,0 +1,1 @@
+const char* parser(char* tokens[], int qtd_tokens, int* idx_operador_principal);
